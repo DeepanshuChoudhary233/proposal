@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Yay! 💕</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #a8edea, #fed6e3);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: "Poppins", sans-serif;
+      position: relative;
+      background: url("https://t3.ftcdn.net/jpg/06/82/64/32/360_F_682643255_TxujY1sICV1MjUZwBju5YVszj8OfbefR.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+    h1 {
+      color:white;
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+    p {
+      color:white;
+      font-size: 1.2rem;
+      margin-bottom: 40px;
+    }
+    .backBtn {
+      position: fixed;
+      bottom: 30px;
+      left: 30px;
+      background: #ff6f91;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      font-size: 1rem;
+      border-radius: 25px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .backBtn:hover {
+      background: #ff4d6d;
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <h1>Yay! I knew it! 😍</h1>
+  <p>You made the right choice 💕</p>
+
+  <!-- Back button -->
+  <button class="backBtn" onclick="goBack()">⬅ Back</button>
+
+  <script>
+    function goBack() {
+      // Takes user back to main question page
+      window.location.href = "index.html";
+    }
+  </script>
+</body>
+</html>

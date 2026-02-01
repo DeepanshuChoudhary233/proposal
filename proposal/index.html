@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Do You Like Me?</title>
+  <style>
+    body {
+      background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: "Poppins", sans-serif;
+      background: url("https://png.pngtree.com/background/20250206/original/pngtree-happy-valentines-day-beautiful-romantic-background-design-vecto-picture-image_15376196.jpg") no-repeat center center fixed;
+      background-size: cover;
+    }
+    h1 {
+      color: #fff;
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    }
+    button {
+      padding: 12px 30px;
+      border: none;
+      margin: 10px;
+      border-radius: 25px;
+      font-size: 1rem;
+      cursor: pointer;
+      font-weight: bold;
+      transition: all 0.3s;
+    }
+    #yesBtn {
+      background: #4caf50;
+      color: white;
+    }
+    #noBtn {
+      background: #f44336;
+      color: white;
+    }
+    #noBtn:hover, #yesBtn:hover {
+      transform: scale(1.1);
+    }
+  </style>
+</head>
+<body>
+  <h1>Do you like me? 💖</h1>
+  <div>
+    <button id="yesBtn">Yes</button>
+    <button id="noBtn">No</button>
+  </div>
+
+  <script>
+    const yesBtn = document.getElementById("yesBtn");
+    const noBtn = document.getElementById("noBtn");
+
+    yesBtn.addEventListener("click", () => {
+      // go to "yes" page
+      window.location.href = "yes.html";
+    });
+
+    noBtn.addEventListener("click", () => {
+      // go to "no" page
+      window.location.href = "no.html";
+    });
+  </script>
+</body>
+</html>
